@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Arooj Abbasi! 👋
 
-<!--
-**abbasiarooj40-eng/abbasiarooj40-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Software Engineering Student | Future Web Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineering student passionate about learning programming and building creative websites. I enjoy exploring new technologies and improving my coding skills.
+
+### 💻 Skills & Technologies
+
+- HTML
+- CSS
+- JavaScript
+- MySQL
+- C++
+
+### 🌱 Currently Learning
+
+- JavaScript
+- Web Development
+- Responsive Web Design
+
+### 🚀 My Goals
+
+- Improve my programming skills.
+- Build creative and responsive websites.
+- Work on real-world projects.
+- Become a professional Web Developer.
+
+### 📂 My Projects
+
+- Personal Portfolio Website
+- Registration Form
+- Responsive Website
+- JavaScript Calculator
+
+### 📫 Connect With Me
+
+- GitHub: Arooj Abbasi
+- Email: aroojabbasi734@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
