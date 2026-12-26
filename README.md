@@ -8,8 +8,8 @@
 
 <br><br>
 
-<a href="https://github.com/Arooj Abbasi">
-<img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=PROFILE+VIEWS&color=9745F5&style=for-the-badge" />
+<a href="https://github.com/abbasiarooj40-eng">
+<img src="https://komarev.com/ghpvc/?username=abbasiarooj40-eng&label=PROFILE+VIEWS&color=9745F5&style=for-the-badge" />
 </a>
 
 </div>
