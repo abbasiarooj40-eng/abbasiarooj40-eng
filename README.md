@@ -95,20 +95,21 @@ A mobile-friendly website using CSS Flexbox and Media Queries.
 </table>
 
 ---
-
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arooj Abbasi&show_icons=true&theme=midnight-purple&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abbasiarooj40-eng&show_icons=true&theme=midnight-purple&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=midnight-purple&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abbasiarooj40-eng&layout=compact&theme=midnight-purple&hide_border=true" />
 
 <br><br>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=midnight-purple&hide_border=true" />
+<img width="80%" src="https://streak-stats.demolab.com?user=abbasiarooj40-eng&theme=midnight-purple&hide_border=true" />
 
 </div>
+
+
 
 ---
 
